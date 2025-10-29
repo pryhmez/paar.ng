@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="paar.ng logo">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="url(#g)"/>
+  <!-- Stylized P mark -->
+  <path fill="#ffffff" d="M188 144h96c56 0 92 32 92 80s-36 80-92 80h-56v64h-40V144zm96 120c34 0 52-15 52-40s-18-40-52-40h-56v80h56z"/>
+</svg>
+
+
